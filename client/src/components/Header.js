@@ -3,7 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { HiMenuAlt3, HiX } from "react-icons/hi";
 
 const Header = () => {
-  const location = useLocation();
+  // const location = useLocation();
   const [isOpen, setIsOpen] = useState(false);
 
   const handleLogoClick = () => {

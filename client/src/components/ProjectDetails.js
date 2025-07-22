@@ -5,13 +5,11 @@ import ProjectsByCategory from "./ProjectsByCategory";
 const ProjectDetails = () => {
   const { projectName } = useParams();
   let foundProject = null;
-  let foundCategory = null;
 
   for (const [category, data] of Object.entries(ProjectsByCategory)) {
     const match = data.projects.find((p) => p.slug === projectName);
     if (match) {
       foundProject = match;
-      foundCategory = category;
       break;
     }
   }

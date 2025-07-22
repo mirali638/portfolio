@@ -5,7 +5,7 @@ import About from "./components/About";
 import Projects from "./components/Projects";
 import Footer from "./components/Footer";
 import Skills from "./components/Skills";
-import Contact from "./components/Contact";
+// import Contact from "./components/Contact";
 import ProjectDetails from "./components/ProjectDetails"; 
 import {Routes, Route} from "react-router-dom";
 
