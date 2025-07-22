@@ -29,8 +29,13 @@ const skillsByCategory = {
     { name: "Git", src: "https://res.cloudinary.com/dfqr6qqt0/image/upload/v1751030867/git-icon_p8kfkg.svg" },
     { name: "GitHub", src: "https://res.cloudinary.com/dfqr6qqt0/image/upload/v1751030866/githb_iujwcw.jpg" },
   ],
+  "Development Tools": [
+    { name: "Postman", src: "https://res.cloudinary.com/dfqr6qqt0/image/upload/v1753193447/postman_rbczjv.jpg" },
+    { name: "Vite", src: "https://res.cloudinary.com/dfqr6qqt0/image/upload/v1753193453/vite_tijtz0.jpg" },
+    { name: "Figma", src: "https://res.cloudinary.com/dfqr6qqt0/image/upload/v1753193439/figma_fwqcon.jpg" },
+    { name: "Canva", src: "https://res.cloudinary.com/dfqr6qqt0/image/upload/v1753193431/canva_ylnqln.jpg" }
+  ]
 };
-
 
 const Skills = () => (
   <section className="max-w-7xl mx-auto px-6 pb-16 space-y-8">

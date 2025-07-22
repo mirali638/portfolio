@@ -1,5 +1,7 @@
 import React, { useState } from "react";
 import { FaStar } from "react-icons/fa";
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 const Contact = () => {
   const [rating, setRating] = useState(0);
@@ -9,7 +11,7 @@ const Contact = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!rating || !feedback.trim()) {
-      alert("Please provide a rating and feedback.");
+      toast.error("Please provide a rating and feedback.");
       return;
     }
 
@@ -23,19 +25,20 @@ const Contact = () => {
       });
 
       if (response.ok) {
-        alert("Thank you for your feedback!");
+        toast.success("Thank you for your feedback!");
         setFeedback("");
         setRating(0);
       } else {
-        alert("Failed to submit feedback. Please try again.");
+        toast.error("Failed to submit feedback. Please try again.");
       }
     } catch (error) {
-      alert("Error submitting feedback. Please try again.");
+      toast.error("Error submitting feedback. Please try again.");
     }
   };
 
   return (
     <section className="max-w-6xl mx-auto px-6 pb-20 text-gray-800 space-y-10">
+      <ToastContainer position="top-center" autoClose={3000} hideProgressBar={false} newestOnTop closeOnClick pauseOnFocusLoss draggable pauseOnHover />
       <div className="bg-gradient-to-br from-emerald-100 via-white to-green-50 border rounded-xl p-12 shadow-md transition-all duration-300">
         <h1 className="text-3xl text-center font-light mb-6 text-gray-900">
           Drop Your Feedback
