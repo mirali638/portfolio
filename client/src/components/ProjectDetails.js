@@ -6,7 +6,7 @@ const ProjectDetails = () => {
   const { projectName } = useParams();
   let foundProject = null;
 
-  for (const [category, data] of Object.entries(ProjectsByCategory)) {
+  for (const [, data] of Object.entries(ProjectsByCategory)) {
     const match = data.projects.find((p) => p.slug === projectName);
     if (match) {
       foundProject = match;
