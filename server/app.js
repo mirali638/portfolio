@@ -6,7 +6,12 @@ const port = 6002;
 require("./db/conn");
 const contactRouter = require("./Routes/contact.js");
 
-app.use(cors());
+app.use(cors({
+  origin: [
+    'http://localhost:3000',
+    'https://mirali-jivani-portfolio.netlify.app'
+  ]
+}));
 app.use(express.json());
 
 app.use('/contact', contactRouter);
