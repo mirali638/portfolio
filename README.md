@@ -2,8 +2,6 @@
 
 A modern, responsive personal portfolio website built with React and Node.js, featuring project showcases, skills, and a feedback form.
 
-**Live Site:** [mirali-jivani-portfolio.netlify.app](https://mirali-jivani-portfolio.netlify.app/)
-
 ---
 
 ## Features
@@ -30,8 +28,8 @@ A modern, responsive personal portfolio website built with React and Node.js, fe
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/mirali638/portfolio.git
-cd portfolio
+git clone (https://github.com/mirali638/portfolio)
+cd your-portfolio-repo
 ```
 
 ### 2. Install Dependencies
@@ -79,23 +77,13 @@ The frontend will run on [http://localhost:3000](http://localhost:3000) and the 
 - **Frontend:** Deployed on [Netlify](https://mirali-jivani-portfolio.netlify.app/)
 - **Backend:** Deployed on [Render](https://mirali-jivani.onrender.com/)
 
-### Update API URLs
-
-In `client/src/components/Contact.js`, the backend URL is set to the Render deployment for production.
-
 ---
 
 ## Feedback & Contact
 
 - Use the feedback form on the site to send your thoughts!
 - Connect via [LinkedIn](https://www.linkedin.com/in/mirali-jivani-26495b280/) or [GitHub](https://github.com/mirali638).
-
----
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
-
+  
 ---
 
 **Live Demo:**  
