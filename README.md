@@ -30,8 +30,8 @@ A modern, responsive personal portfolio website built with React and Node.js, fe
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/your-portfolio-repo.git
-cd your-portfolio-repo
+git clone https://github.com/mirali638/portfolio.git
+cd portfolio
 ```
 
 ### 2. Install Dependencies
