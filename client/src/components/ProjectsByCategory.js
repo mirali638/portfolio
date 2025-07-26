@@ -116,19 +116,19 @@ const ProjectsByCategory = {
         ]
       },
       {
-        name: "Amazon Clone",
-        slug: "amazon-clone",
-        description: "A clone of the Amazon shopping platform.",
+        name: "Password Generator",
+        slug: "password-generator",
+        description: "A tool to generate secure passwords.",
         description2:
-          "Built a static Amazon homepage clone, replicating the layout, header, navigation bar, product cards, and footer sections.",
-        link: "https://github.com/mirali638/amazon-clone-using-html-and-css",
-        image: "https://res.cloudinary.com/dfqr6qqt0/image/upload/v1751031931/ac_ieimjm.png",
-        stack: ["HTML", "CSS"],
+          "Built a password generator that creates strong, random passwords based on user-defined criteria such as length and character types.",
+        link: "https://github.com/mirali638/password-generator",
+        image: "https://res.cloudinary.com/dfqr6qqt0/image/upload/v1753549343/Screenshot_2025-07-26_223028_u9jz5u.png",
+        stack: ["Tailwind CSS", "React"],
         learnings: [
-          "Strengthened understanding of HTML structure and semantic tags for organizing content.",
-          "Practiced using CSS Flexbox and Grid for layout alignment and responsiveness.",
-          "Improved skills in replicating real-world websites by analyzing design elements and writing clean CSS.",
-          "Gained experience in making responsive layouts that adapt to different screen sizes."
+          "Enhanced understanding of React state management using useState for dynamic input handling.",
+          "useCallback to optimize performance by memoizing functions that generate passwords.",
+          "useEffect to handle side effects, such as copying the generated password to the clipboard.",
+          "useRef to manage focus on the password input field for better user experience.",
         ]
       }
     ]
