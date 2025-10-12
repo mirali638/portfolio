@@ -17,7 +17,7 @@ const Home = () => {
             and a coder growing through every bug.
           </p>
           <a
-            href="/skill/mr.pdf" 
+            href="/skill/resume.pdf" 
             target="_blank"
             rel="noopener noreferrer"
             className="px-5 py-2 text-lg font-medium tracking-wide border border-gray-400 text-gray-800 rounded-full hover:bg-gradient-to-r from-emerald-100 via-green-100 to-gray-100 hover:shadow-md transition-all duration-300"
