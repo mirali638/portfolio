@@ -186,8 +186,6 @@ const ProjectsByCategory = {
           "Enhanced data visualization abilities by creating interactive charts and dashboards to present analytical insights from user-uploaded datasets.",
         ],
       },
-    ],
-    projects: [
       {
         name: "Vingo - Food Delivery App",
         slug: "vingo-food-delivery-app",
@@ -243,7 +241,7 @@ const ProjectsByCategory = {
           "Mastered payment gateway integration by implementing Razorpay for secure online payments, payment verification systems, and supporting multiple payment methods including cash-on-delivery.",
         ],
       },
-    ],
+    ]
   },
 };
 
