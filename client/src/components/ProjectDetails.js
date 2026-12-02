@@ -37,14 +37,16 @@ const ProjectDetails = () => {
                 🚀 Live Demo
               </a>
             )}{" "}
-            <a
-              href={foundProject.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-6 py-2 text-sm sm:text-base font-medium tracking-wide border border-gray-300 text-gray-800 rounded-full hover:bg-gradient-to-r from-emerald-100 via-green-100 to-gray-100 hover:shadow-md transition-all duration-300"
-            >
-              🔗 GitHub Repo
-            </a>
+            {foundProject.link && (
+              <a
+                href={foundProject.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-6 py-2 text-sm sm:text-base font-medium tracking-wide border border-gray-300 text-gray-800 rounded-full hover:bg-gradient-to-r from-emerald-100 via-green-100 to-gray-100 hover:shadow-md transition-all duration-300"
+              >
+                🔗 GitHub Repo
+              </a>
+            )}             
             <Link
               to="/projects"
               className="px-6 py-2 text-sm sm:text-base font-medium tracking-wide border border-gray-300 text-gray-800 rounded-full hover:bg-gradient-to-r from-green-100 via-emerald-100 to-white hover:shadow-md transition-all duration-300"

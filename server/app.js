@@ -2,7 +2,7 @@ require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
 const app = express();
-const port = 6002;
+const port = process.env.PORT || 6002;
 require("./db/conn");
 const contactRouter = require("./Routes/contact.js");
 
